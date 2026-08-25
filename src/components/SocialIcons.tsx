@@ -65,7 +65,7 @@ const SocialIcons = () => {
           </a>
         </span>
         <span>
-          <a href="https://www.linkedin.com" target="_blank">
+          <a href="https://www.linkedin.com/in/siddheshwar-gayke-21065a317?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
             <FaLinkedinIn />
           </a>
         </span>

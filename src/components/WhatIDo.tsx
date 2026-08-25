@@ -88,23 +88,19 @@ const WhatIDo = () => {
 
             <div className="what-content-in">
               <h3>DEVELOP</h3>
-              <h4>Description</h4>
+              <h4>Amazon Clone 🛒</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae.
+                 Built a responsive Amazon-inspired e-commerce interface with product listings, search, categories, cart UI, and responsive design.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
                 <div className="what-tags">JavaScript</div>
-                <div className="what-tags">TypeScript</div>
-                <div className="what-tags">Three.js</div>
-                <div className="what-tags">React</div>
                 <div className="what-tags">Css</div>
-                <div className="what-tags">Node.js</div>
-                <div className="what-tags">Next.js</div>
-                <div className="what-tags">Express.js</div>
-                <div className="what-tags">PHP</div>
-                <div className="what-tags">MySql</div>
+                 <div className="what-tags">Git-github</div>
+                  <div className="what-tags">HTML</div>
+               
+                 
+        
               </div>
               <div className="what-arrow"></div>
             </div>
@@ -128,22 +124,22 @@ const WhatIDo = () => {
             </div>
             <div className="what-corner"></div>
             <div className="what-content-in">
-              <h3>DESIGN</h3>
-              <h4>Description</h4>
+              <h3>DEVELOP</h3>
+              <h4>Job Portal</h4>
               <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas
-                quia aliquid laboriosam ducimus sit molestiae
+                Full-stack job portal with JWT authentication, role-based access, job posting, student profiles, employer management, and job application features.
               </p>
               <h5>Skillset & tools</h5>
               <div className="what-content-flex">
-                <div className="what-tags">Blender</div>
-                <div className="what-tags">Zbrush</div>
-                <div className="what-tags">UI Design</div>
-                <div className="what-tags">Motion</div>
-                <div className="what-tags">Rigging</div>
-                <div className="what-tags">3D Animation</div>
-                <div className="what-tags">Character Design</div>
-                <div className="what-tags">Modelling</div>
+                <div className="what-tags">JAVA</div>
+                <div className="what-tags">SpringBoot</div>
+                <div className="what-tags">Spring Security</div>
+                <div className="what-tags">Sql</div>
+                <div className="what-tags">React</div>
+                <div className="what-tags">JavaScript</div>
+                <div className="what-tags">Jwt</div>
+                <div className="what-tags">Rest api</div>
+                <div className="what-tags">git</div>
               </div>
               <div className="what-arrow"></div>
             </div>

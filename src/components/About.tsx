@@ -6,9 +6,17 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+
+                      Hi, I'm **Siddheshwar 👋**
+
+I'm an IT Engineering student** and aspiring **Full Stack Java Developer** passionate about building real-world applications and solving problems with code.
+
+I work with **Java, Spring Boot, Spring Security, React, SQL, REST APIs, and JWT**, while continuously improving my **DSA, System Design, Cloud, and AI** skills.
+
+I enjoy turning ideas into **scalable, user-focused applications** and learning by building.
+
+**Building. Learning. Growing. 🚀**
+
         </p>
       </div>
     </div>
